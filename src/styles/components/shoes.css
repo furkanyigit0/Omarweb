@@ -1,0 +1,157 @@
+/* ============================================================
+   SHOES PAGE (Split Layout + Text)
+   ============================================================ */
+
+body.page-shoes {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-white);
+  height: auto;
+  overflow-x: hidden;
+}
+
+/* Header Override for Shoes page */
+.site-header--shoes {
+  position: relative; /* Sits naturally at the top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Split Section */
+.split-layout {
+  display: flex;
+  width: 100vw;
+  height: 75vh; /* Large enough to be hero, leaves room for text */
+  position: relative;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Individual Pane */
+.split-pane {
+  flex: 1; 
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* The Background Image */
+.split-pane__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('../../assets/shoes-split-clean.png');
+  background-size: 200% 100%; /* Important: makes the image span both panes */
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.split-pane--women .split-pane__bg {
+  background-position: left center;
+}
+
+.split-pane--man .split-pane__bg {
+  background-position: right center;
+}
+
+/* Subtle overlay */
+.split-pane__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.15);
+  z-index: 2;
+}
+
+/* Content wrapper (Line + Box) */
+.split-pane__content {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  pointer-events: none; /* Let hover hit the link itself */
+}
+
+/* Box Styling */
+.split-box {
+  border: 1px solid var(--color-white);
+  color: var(--color-white);
+  padding: 0.8rem 3rem;
+  font-family: var(--font-primary);
+  font-size: 1.2rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  background: transparent;
+}
+
+.split-box--women {
+  background-color: var(--color-pink-accent); /* Pink background as requested */
+  color: var(--color-black);
+  border-color: var(--color-pink-accent);
+}
+
+.split-box--man {
+  /* Removed the blur hack since the new image is clean */
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Line Styling */
+.split-line {
+  height: 1px;
+  background-color: var(--color-white);
+  flex-grow: 1;
+}
+
+/* Spacer to push the box away from the center text */
+.split-spacer {
+  flex-basis: 15%; /* Reverted to natural spacing */
+}
+
+/* Central Text */
+.split-center-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Perfectly centered */
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  color: var(--color-white);
+  z-index: 20;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+/* Bottom Text Section */
+.shoes-info {
+  padding: 3rem 4rem;
+  background-color: var(--color-white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #333; /* Line below text before the white padding ends */
+  margin-bottom: 1rem; /* The small white gap at the very bottom */
+}
+
+.shoes-info__text {
+  max-width: 800px;
+  text-align: center;
+}
+
+.shoes-info__text p {
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-black);
+  font-weight: 500;
+}

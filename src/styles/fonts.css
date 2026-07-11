@@ -1,0 +1,108 @@
+/* ============================================================
+   KLEIN FONT — @font-face Declarations
+   Omar Capalbo Portfolio — Brand Typography
+   
+   Font dosyaları: src/assets/fonts/klein/ dizinine yerleştirilmeli.
+   Ağırlıklar: Light (300), Regular (400), Medium (500), Bold (700)
+   + İtalik varyantlar + Condensed varyantlar
+   ============================================================ */
+
+/* --- Klein Light (45) --- */
+@font-face {
+  font-family: 'Klein';
+  src: url('../assets/fonts/klein/Klein-45 Light.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-45 Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Klein Light Italic (46) --- */
+@font-face {
+  font-family: 'Klein';
+  src: url('../assets/fonts/klein/Klein-46 Light Italic.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-46 Light Italic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- Klein Regular (55) --- */
+@font-face {
+  font-family: 'Klein';
+  src: url('../assets/fonts/klein/Klein-55 Regular.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-55 Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Klein Regular Italic (56) --- */
+@font-face {
+  font-family: 'Klein';
+  src: url('../assets/fonts/klein/Klein-56 Regular Italic.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-56 Regular Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- Klein Condensed Regular (57) --- */
+@font-face {
+  font-family: 'Klein Condensed';
+  src: url('../assets/fonts/klein/Klein-57 Condensed Reg.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-57 Condensed Reg.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Klein Medium (65) --- */
+@font-face {
+  font-family: 'Klein';
+  src: url('../assets/fonts/klein/Klein-65 Medium.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-65 Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Klein Medium Italic (66) --- */
+@font-face {
+  font-family: 'Klein';
+  src: url('../assets/fonts/klein/Klein-66 Medium Italic.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-66 Medium Italic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- Klein Condensed Medium (67) --- */
+@font-face {
+  font-family: 'Klein Condensed';
+  src: url('../assets/fonts/klein/Klein-67 Condensed Med.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-67 Condensed Med.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Klein Bold (75) --- */
+@font-face {
+  font-family: 'Klein';
+  src: url('../assets/fonts/klein/Klein-75 Bold.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-75 Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Klein Bold Italic (76) --- */
+@font-face {
+  font-family: 'Klein';
+  src: url('../assets/fonts/klein/Klein-76 Bold Italic.otf') format('opentype'),
+       url('../assets/fonts/klein/Klein App-76 Bold Italic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,137 @@
+/* ============================================================
+   WOMEN'S FOOTWEAR PAGE
+   ============================================================ */
+
+body.page-women {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+.women-content {
+  padding-bottom: 4rem; /* Space before footer */
+}
+
+/* 1. Hero Video */
+.women-hero {
+  width: 100%;
+  margin-bottom: 4rem; /* Some space before text block */
+}
+
+.women-hero__video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 2. Text Block */
+.women-text-block {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 6rem auto;
+  padding: 0 2rem;
+  font-family: var(--font-primary);
+}
+
+.women-text-block__title {
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin-bottom: 2.5rem;
+  line-height: 1.4;
+}
+
+.women-text-block__desc {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  font-weight: 300;
+  color: #111;
+  text-transform: none;
+}
+
+/* 3. Moodboards */
+.women-moodboard {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto 4rem auto;
+  padding: 0 1rem;
+}
+
+.women-moodboard__img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 4. Product Grids */
+.women-products {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto 6rem auto;
+  padding: 0 1rem;
+}
+
+.women-products__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.product-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-item__img-wrapper {
+  width: 100%;
+  aspect-ratio: 1 / 1.1; /* Slightly taller than square to match reference */
+  background-color: #f7f7f7; /* Very light grey background from reference */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+
+.product-item__img-wrapper img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.product-item__title {
+  font-family: var(--font-primary);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-align: center;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+/* Footer */
+.women-footer {
+  text-align: center;
+  margin-top: 6rem;
+  padding-top: 2rem;
+  border-top: 1px solid #eaeaea;
+  font-family: var(--font-primary);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #333;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .women-products__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .women-products__grid {
+    grid-template-columns: 1fr;
+  }
+}

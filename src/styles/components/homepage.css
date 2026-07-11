@@ -1,0 +1,123 @@
+/* ============================================================
+   HOMEPAGE — New Reference Design
+   ============================================================ */
+
+
+
+/* ---- Fixed Hero Background ---- */
+.hero-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 1; /* Behind the white scrollable content */
+  background-color: var(--color-bg-hero);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* padding-top removed to let the image truly fill the screen */
+}
+
+.hero__image-wrapper {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px; /* Offset for the header */
+}
+
+.hero__image-wrapper img {
+  max-width: 85%;
+  max-height: 80vh;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* ---- Scrollable Overlay Content ---- */
+.content-overlay {
+  position: relative;
+  z-index: 2; /* Sits on top of the hero container */
+  margin-top: 100vh; /* Start completely below the viewport */
+  background-color: rgba(255, 255, 255, 0.88); /* Slightly transparent white background */
+  backdrop-filter: blur(5px); /* Adds a premium frosted glass effect */
+  -webkit-backdrop-filter: blur(5px);
+  box-shadow: 0 -20px 40px rgba(0,0,0,0.03);
+}
+
+/* ---- Timeline Section ---- */
+.timeline-section {
+  padding: 8rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent; /* Let the content-overlay handle the background */
+}
+
+.timeline__image-wrapper {
+  max-width: 1400px;
+  width: 100%;
+}
+
+.timeline__image-wrapper img {
+  width: 100%;
+  height: auto;
+}
+
+/* ---- Bio Section ---- */
+.bio-section {
+  padding: 6rem 2rem 10rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent; /* Let the content-overlay handle the background */
+}
+
+.bio__content {
+  max-width: 900px;
+  text-align: center;
+}
+
+.bio__content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  font-weight: 400;
+  color: var(--color-black);
+}
+
+/* ---- Footer ---- */
+.site-footer {
+  background-color: var(--color-text-muted);
+  color: var(--color-white);
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-footer__links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.site-footer a {
+  color: var(--color-white);
+  font-size: 0.9rem;
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+  .site-header__nav {
+    display: none; /* simple mobile hide for now */
+  }
+}
