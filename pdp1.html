@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omar Capalbo — Soft Suede Derby Shoe</title>
+  <meta name="description" content="Product detail page for Soft Suede Derby Shoe." />
+
+  <link rel="stylesheet" href="./src/styles/main.css" />
+  <link rel="stylesheet" href="./src/styles/components/pdp1.css" />
+</head>
+<body class="page-pdp">
+
+  <!-- GLOBAL HEADER -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <nav class="site-header__nav site-header__nav--left">
+        <a href="/index.html#about">ABOUT ME</a>
+        <a href="/shoes.html">SHOES</a>
+        <a href="/index.html#accessories">ACCESSORIES</a>
+        <a href="/index.html#bijoux">BIJOUX</a>
+        <a href="/index.html#sunglasses">SUNGLASSES</a>
+      </nav>
+
+      <div class="site-header__logo">
+        <a href="/index.html">OC</a>
+      </div>
+
+      <nav class="site-header__nav site-header__nav--right">
+        <a href="/index.html#cv">CV</a>
+        <a href="/index.html#teaser">TEASER</a>
+        <a href="/index.html#contact">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pdp-layout">
+    
+    <!-- LEFT PANEL (Scrollable Gallery) -->
+    <div class="pdp-gallery">
+      
+      <div class="pdp-gallery__item gsap-reveal">
+        <div class="pdp-box">
+          <img src="./src/assets/pdp1/first-shoe-foto .png" alt="Profile View" />
+        </div>
+      </div>
+
+      <div class="pdp-gallery__item gsap-reveal">
+        <div class="pdp-box">
+          <img src="./src/assets/pdp1/sketch.svg" alt="Technical Sketch" />
+        </div>
+      </div>
+
+      <div class="pdp-gallery__item gsap-reveal">
+        <div class="pdp-box">
+          <img src="./src/assets/pdp1/second-real-shoe-up-angel.png" alt="Top Angle View" />
+        </div>
+      </div>
+
+      <!-- Asymmetrical 3-part collage -->
+      <div class="pdp-collage gsap-reveal">
+        <div class="pdp-collage-left pdp-box">
+          <img src="./src/assets/pdp1/last-part-middle-left.png" alt="Collage Left" />
+        </div>
+        <div class="pdp-collage-right-top pdp-box">
+          <img src="./src/assets/pdp1/last-part-top-right.png" alt="Collage Top Right" />
+        </div>
+        <div class="pdp-collage-right-bottom pdp-box">
+          <img src="./src/assets/pdp1/last-part-bottom-right.png" alt="Collage Bottom Right" />
+        </div>
+      </div>
+
+      <!-- Extra images in case they are needed -->
+      <div class="pdp-gallery__item gsap-reveal">
+        <div class="pdp-box">
+          <img src="./src/assets/pdp1/Varlık 23@4x.png" alt="Extra View 1" />
+        </div>
+      </div>
+      <div class="pdp-gallery__item gsap-reveal">
+        <div class="pdp-box">
+          <img src="./src/assets/pdp1/Varlık 58@4x.png" alt="Extra View 2" />
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT PANEL (Sticky Info) -->
+    <div class="pdp-info-wrapper">
+      <div class="pdp-info">
+        <h1 class="pdp-info__title">SOFT SUEDE DERBY SHOE</h1>
+        <p class="pdp-info__desc">
+          Commercial footwear project developed for Zara Man.<br>
+          Designed in two colorways; burgundy suede option selected for final production.
+        </p>
+        
+        <div class="pdp-options">
+          <div class="pdp-option">
+            <img src="./src/assets/pdp1/option1.png" class="pdp-option__img" alt="Color Option 1" />
+            <img src="./src/assets/pdp1/option1-exp.png" class="pdp-option__label" alt="Color Code 1" />
+          </div>
+          <div class="pdp-option">
+            <img src="./src/assets/pdp1/option2.png" class="pdp-option__img" alt="Color Option 2" />
+            <img src="./src/assets/pdp1/option2-exp.png" class="pdp-option__label" alt="Color Code 2" />
+          </div>
+          <div class="pdp-option">
+            <img src="./src/assets/pdp1/option3.png" class="pdp-option__img" alt="Color Option 3" />
+            <img src="./src/assets/pdp1/option3-exp.png" class="pdp-option__label" alt="Color Code 3" />
+          </div>
+          <div class="pdp-option">
+            <img src="./src/assets/pdp1/option4.png" class="pdp-option__img" alt="Color Option 4" />
+            <img src="./src/assets/pdp1/option4-exp.png" class="pdp-option__label" alt="Color Code 4" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script type="module" src="./src/js/pages/pdp1.js"></script>
+</body>
+</html>

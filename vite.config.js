@@ -11,7 +11,8 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         shoes: resolve(__dirname, 'shoes.html'),
-        women: resolve(__dirname, 'women.html')
+        women: resolve(__dirname, 'women.html'),
+        pdp1: resolve(__dirname, 'pdp1.html')
       }
     }
   },
