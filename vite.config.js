@@ -7,6 +7,13 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     assetsInlineLimit: 0,
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'index.html'),
+        shoes: resolve(__dirname, 'shoes.html'),
+        women: resolve(__dirname, 'women.html')
+      }
+    }
   },
   resolve: {
     alias: {
