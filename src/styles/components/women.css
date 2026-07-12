@@ -33,17 +33,31 @@ body.page-women {
 }
 
 .women-text-block__title {
-  font-size: 1.5rem;
-  font-weight: 400;
-  letter-spacing: 0.05em;
+  font-size: 2.2rem; /* Larger font */
+  font-weight: 700; /* Bold */
+  letter-spacing: 0.1em;
   margin-bottom: 2.5rem;
-  line-height: 1.4;
+  line-height: 1.2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  white-space: nowrap; /* Prevent breaking the title randomly */
+}
+
+.women-text-block__title::before,
+.women-text-block__title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-black);
+  min-width: 50px; /* Ensure lines are visible on smaller screens */
 }
 
 .women-text-block__desc {
-  font-size: 0.85rem;
-  line-height: 1.6;
-  font-weight: 300;
+  font-size: 1rem; /* Slightly larger */
+  line-height: 1.8;
+  font-weight: 400; /* Slightly heavier for readability */
   color: #111;
   text-transform: none;
 }
@@ -98,6 +112,7 @@ body.page-women {
   height: 90%;
   object-fit: contain;
   object-position: center;
+  mix-blend-mode: multiply; /* Removes white background, keeps shadows */
 }
 
 .product-item__title {

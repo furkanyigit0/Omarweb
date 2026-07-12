@@ -7,14 +7,25 @@ body.page-pdp {
   color: var(--color-black);
 }
 
+/* Breadcrumb */
+.pdp-breadcrumb {
+  margin-top: 80px; /* Offset header */
+  padding: 1.5rem 4rem;
+  font-family: var(--font-primary);
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+  border-bottom: 1px solid #ccc;
+}
+
 .pdp-layout {
   display: flex;
   width: 100%;
-  max-width: 1600px;
-  margin: 0 auto;
-  padding: 2rem 4rem; /* Padding from edges */
-  gap: 4rem;
-  align-items: flex-start; /* Crucial for sticky to work on the right side */
+  max-width: 100%; /* Full width */
+  margin: 0;
+  padding: 0;
+  gap: 0; /* No gap so panels touch */
+  align-items: flex-start;
 }
 
 /* ------------------------------------------------------------
@@ -22,6 +33,9 @@ body.page-pdp {
    ------------------------------------------------------------ */
 .pdp-gallery {
   width: 60%;
+  background-color: #f4f4f4; /* Grey background */
+  padding: 4rem; /* Internal padding */
+  border-right: 1px solid #ccc;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -88,6 +102,8 @@ body.page-pdp {
   width: 40%;
   position: sticky;
   top: 100px; /* Stick below the header */
+  padding: 4rem; /* Internal padding */
+  background-color: var(--color-white);
 }
 
 .pdp-info {
@@ -99,22 +115,22 @@ body.page-pdp {
 
 .pdp-info__title {
   font-family: var(--font-primary);
-  font-size: 1.1rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
+  font-size: 1.8rem; /* Larger font */
+  font-weight: 700; /* Bold */
+  letter-spacing: 0.05em;
   margin-bottom: 2rem;
   text-transform: uppercase;
 }
 
 .pdp-info__desc {
   font-family: var(--font-primary);
-  font-size: 0.8rem;
+  font-size: 0.75rem; /* Smaller description */
   line-height: 1.6;
   font-weight: 300;
   color: #333;
   max-width: 80%;
   margin-bottom: 3rem;
-  text-transform: uppercase; /* In reference, the text looks uppercase or small caps */
+  text-transform: none; /* Changed from uppercase to none for readability */
 }
 
 /* Options / Variations */
@@ -142,6 +158,14 @@ body.page-pdp {
   width: auto;
   height: 8px; /* The tiny text labels */
   object-fit: contain;
+}
+
+.pdp-divider {
+  width: 80%;
+  height: 1px;
+  background-color: #ccc;
+  border: none;
+  margin-top: 3rem; /* Space below options */
 }
 
 /* Responsive */
